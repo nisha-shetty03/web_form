@@ -1,0 +1,1 @@
+This is a simple web app which displays resume and bio data of a person

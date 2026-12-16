@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bio-data | Nisha Shetty</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>Nisha Shetty</strong>
+  <nav><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html" class=active aria-current=page>Bio-data</a><button id="theme" type="button">Dark mode</button></nav>
+</header>
+<main class="bio">
+<h1>Bio-data</h1>
+<section><h2>Personal details</h2><dl><div><dt>Full name</dt><dd>Nisha Shetty</dd></div><div><dt>Date of birth</dt><dd><time id="dob" datetime="2006-04-03">3 April 2006</time></dd></div><div><dt>Age</dt><dd><span id="age"></span></dd></div><div><dt>Gender</dt><dd>Female</dd></div><div><dt>Nationality</dt><dd>Indian</dd></div><div><dt>Address</dt><dd>Udupi, Karnataka, India</dd></div><div><dt>Languages</dt><dd>Kannada, English, Hindi</dd></div></dl></section>
+<section><h2>Career objective</h2><p>To begin as a web developer and work on real projects.</p></section>
+<section><h2>Educational qualification</h2><div class="scroll"><table><tr><th>Course</th><th>Institution</th><th>Year</th><th>Score</th></tr><tr><td>BE</td><td>SMVITM College</td><td>2028 (expected)</td><td>9.2 CGPA so far</td></tr><tr><td>PUC (Science)</td><td>Vidyodaya PU College</td><td>2024</td><td>94.6%</td></tr><tr><td>SSLC</td><td> B.M School</td><td>2022</td><td>97.44%</td></tr></table></div></section>
+<section><h2>Technical skills</h2><ul><li>HTML and CSS</li><li>JavaScript</li><li>Java</li><li>SQL</li></ul></section>
+<section><h2>Projects</h2><p>Select a project to read about it.</p><div class="project"><button type="button" class="proj" aria-expanded="false" aria-controls="library">Quiz management system</button><p id="library" hidden>A Java and MySQL application that publishes quiz, manages access based on role (admin,students), and shows marks scored as a result.</p></div><div class="project"><button type="button" class="proj" aria-expanded="false" aria-controls="website">plant disease detection</button><p id="website" hidden>Detects the disease that a plant has based on the images of the plant.Submits a report of plant health as a result.</p></div><div class="project"><button type="button" class="proj" aria-expanded="false" aria-controls="todo">Cattle breed detection</button><p id="todo" hidden>An Ai based system that detects the breed of the cattle based on image .Provides detail of the detected breed .</p></div></section>
+<section><h2>Hobbies</h2><ul><li>Reading</li><li>Craft</li><li>Badminton</li></ul></section>
+<section><h2>Strengths</h2><ul><li>Quick learner</li><li>Good team player</li><li>Punctual</li><li>Positive attitude</li></ul></section>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
